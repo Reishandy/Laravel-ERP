@@ -280,7 +280,7 @@ export default function LandingPage() {
                         </div>
                         <div className="mt-8 flex space-x-6 md:order-2 md:mt-0">
                             <a
-                                href="https://reishandy.my.id"
+                                href="https://reishandy.id"
                                 target="_blank"
                                 className="text-muted-foreground transition-all duration-300 hover:scale-110 hover:text-foreground"
                             >
