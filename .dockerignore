@@ -1,0 +1,16 @@
+.git
+.gitignore
+.github
+.env
+.env.*
+node_modules
+vendor
+tests
+public/build
+public/hot
+public/storage
+storage/logs/*
+storage/framework/cache/*
+storage/framework/sessions/*
+storage/framework/views/*
+.DS_Store
